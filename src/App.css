@@ -738,6 +738,15 @@ body {
   color: var(--brown);
 }
 
+.publication-citation {
+  padding: 10px 12px;
+  border-left: 3px solid var(--orange);
+  background: rgba(255, 240, 212, 0.7);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
 /* ─── Contact & Footer ─────────────────────────────────────── */
 .contact-strip {
   background-color: #1A1100;

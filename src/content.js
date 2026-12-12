@@ -82,9 +82,11 @@ export const skills = [
     domain: "Programming",
     items: [
       { name: "Python", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/python.svg" },
+      { name: "JAVA", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openjdk.svg" }, 
       { name: "JavaScript", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/javascript.svg" },
-      { name: "JAVA", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openjdk.svg" },    
+  
       { name: "SQL", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/mysql.svg" },
+      { name: "C", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/c.svg" },
     ],
   },
   {
@@ -114,17 +116,17 @@ export const skills = [
       { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/postgresql.svg" },
     ],
   },
-  {
-    domain: "AI Concepts",
-    items: [
-      { name: "LLM Fundamentals", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openai.svg" },
-      { name: "AI Agents", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openai.svg" },
-      { name: "RAG", icon: "https://cdn.jsdelivr.net/npm/simple-icons@16.38.0/icons/langchain.svg" },
-      { name: "MCP", icon: "https://cdn.jsdelivr.net/npm/simple-icons@16.38.0/icons/modelcontextprotocol.svg" },
-      { name: "Vector DB", icon: "https://cdn.jsdelivr.net/npm/@tabler/icons@3.52.0/icons/outline/database.svg" },
-      { name: "Prompt Engineering", icon: "https://cdn.jsdelivr.net/npm/@tabler/icons@3.52.0/icons/outline/message-chatbot.svg" },
-    ],
-  },
+  // {
+  //   domain: "AI Concepts",
+  //   items: [
+  //     { name: "LLM Fundamentals", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openai.svg" },
+  //     { name: "AI Agents", icon: "https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openai.svg" },
+  //     { name: "RAG", icon: "https://cdn.jsdelivr.net/npm/simple-icons@16.38.0/icons/langchain.svg" },
+  //     { name: "MCP", icon: "https://cdn.jsdelivr.net/npm/simple-icons@16.38.0/icons/modelcontextprotocol.svg" },
+  //     { name: "Vector DB", icon: "https://cdn.jsdelivr.net/npm/@tabler/icons@3.52.0/icons/outline/database.svg" },
+  //     { name: "Prompt Engineering", icon: "https://cdn.jsdelivr.net/npm/@tabler/icons@3.52.0/icons/outline/message-chatbot.svg" },
+  //   ],
+  // },
   {
     domain: "Tools",
     items: [
@@ -140,7 +142,7 @@ export const skills = [
 export const experience = [
   {
     id: "intern",
-    company: "Indian Statistical Institute, Kolkata",
+    company: "IDEAS, Indian Statistical Institute, Kolkata",
     role: "Autumn Intern (AI & Data Science)",
     duration: "Sept 2026 – Nov 2026",
     mode: "Remote · Kolkata, India",
@@ -152,15 +154,15 @@ export const experience = [
 
 export const projects = [
   
-  {
-  id: 9,
-  name: "Enterprise HR Policy Agentic RAG Copilot",
-  techStack: ["LangGraph", "FastAPI", "Pinecone", "OpenAI", "Tavily", "JavaScript"],
-  description:
-    "Agentic RAG copilot for answering HR policy questions using private document retrieval, evidence grading, and web search fallback.",
-  github: "https://github.com/Surajit-Tunga/Enterprise-HR-Policy-Agentic-RAG-Copilot",
-  level: "Advanced",
-},
+//   {
+//   id: 9,
+//   name: "Enterprise HR Policy Agentic RAG Copilot",
+//   techStack: ["LangGraph", "FastAPI", "Pinecone", "OpenAI", "Tavily", "JavaScript"],
+//   description:
+//     "Agentic RAG copilot for answering HR policy questions using private document retrieval, evidence grading, and web search fallback.",
+//   github: "https://github.com/Surajit-Tunga/Enterprise-HR-Policy-Agentic-RAG-Copilot",
+//   level: "Advanced",
+// },
   
   {
     id: 8,
@@ -248,6 +250,8 @@ export const publications = [
     title: "Dhristhi - Robust Change Detection, Monitoring, and Alert System on User-defined AOI using Multi-Temporal Sentinel-2 Satellite Imagery",
     publisher: "Vol. 20 No. 1 (2026): Journal of Geomatics",
     url: "https://onlinejog.org/index.php/journal_of_geomatics/article/view/300",
+    type: "Article",
+    cite: "Tunga, S., Dasgupta, S., Kar, A., Pramanik, T., & Banerjee, N. (2026). Dhristhi-Robust Change Detection, Monitoring, and Alert System on User-defined AOI using Multi-Temporal Sentinel-2 Satellite Imagery. Journal of Geomatics, 20(1), 99-104.",
     description:
       "Served as a primary author in the development of “Dhristhi”, an automated Web-GIS platform for near real-time Land Use Land Cover (LULC) monitoring and change detection. Contributed to integrating U-Net based deep learning segmentation, Object-Based Post-Classification Comparison (OBC), and Random Forest based validation using spectral indices such as NDVI and NDBI. The system provides a fully automated workflow for detecting urban sprawl and deforestation, generating alerts and reports with minimal technical intervention. Achieved 92.1% overall accuracy with strong performance in anthropogenic change detection.",
   },
@@ -257,6 +261,7 @@ export const publications = [
     title: "Speaking System for Mute People by Hand Gesture Using Image Processing",
     publisher: "INDIAN PATENT OFFICE",
     url: "https://lnkd.in/p/gbHTPKT9",
+    type: "Patent",
     description:
       "Co-inventor of the Indian patent 'Speaking System for Mute People by Hand Gesture Using Image Processing' (Application No. 202631019297 A). Developed a machine learning and image processing-based system that translates sign language gestures into text and audible speech in real time.",
   },
